@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# PyCharm
+.idea/
+
+# Test and coverage files
+.coverage
+htmlcov/
+.pytest_cache/
